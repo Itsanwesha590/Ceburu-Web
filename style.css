@@ -58,6 +58,7 @@ a {
 .primary-btn>span {
   position: relative;
   z-index: 2;
+  color: var(--secondary-color);
 }
 
 .primary-btn:hover::after {
@@ -69,13 +70,19 @@ a {
   transition: 1s;
 }
 
-.row{
+.row {
   display: flex;
   flex-wrap: wrap;
   margin: 0 -15px;
 }
-.col-50{
+
+.col-50 {
   width: 50%;
+  padding: 0 15px;
+}
+
+.col-2 {
+  width: calc(8.33%*2);
   padding: 0 15px;
 }
 
@@ -267,56 +274,66 @@ nav .primary-btn {
 SUPPORT SECTION
 ==============*/
 
-.support-sec{
+.support-sec {
   padding: 120px 0;
 }
-.spprt-img{
+
+.spprt-img {
   max-width: 745px;
-  position:relative;
+  position: relative;
 }
-.spprt-img>img{
-  width:100%;
-  height:100%;
+
+.spprt-img>img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   border-radius: 30px;
 }
-.spprt-img::after{
-  content:"";
+
+.spprt-img::after {
+  content: "";
   height: 355px;
-  width:355px;
+  width: 355px;
   background: var(--primary-color);
   position: absolute;
   left: 50%;
-  top:50%;
-  transform: translate(-50%,-50%);
+  top: 50%;
+  transform: translate(-50%, -50%);
   filter: blur(500px);
   z-index: -1;
 }
-.spport-row{
+
+.spport-row {
   align-items: center;
 }
-.spprt-cntn{
+
+.spprt-cntn {
   max-width: 497px;
 }
-.subtitle{
+
+.subtitle {
   text-transform: uppercase;
   letter-spacing: 8px;
 }
-.spprt-cntn .title4{
+
+.spprt-cntn .title4 {
   max-width: 380px;
   margin-top: 15px;
   margin-bottom: 31px;
 }
-.title4{
+
+.title4 {
   font-weight: 500;
   font-size: 60px;
   line-height: calc(60/60);
 }
-.spprt-cntn p{
+
+.spprt-cntn p {
   line-height: calc(24/16);
   margin-bottom: 33px;
 }
-.spprt-cntn .secondary-btn{
+
+.spprt-cntn .secondary-btn {
   border: 1px solid var(--secondary-color) !important;
 }
 
@@ -324,139 +341,292 @@ SUPPORT SECTION
 WHO-WE-ARE-SECTION
 ======================
 */
-.who-we-are-sec{
+.who-we-are-sec {
   padding: 281px;
   border-radius: 0 0 11.979vw 11.979vw;
   background: url("./assets/whoweareimg.png") no-repeat center/cover;
 }
-.who-we-are-sec .subtitle{
-  color:#ffff;
-}
-.who-we-are-sec .title5{
-  margin:15px 0 31px;
-  max-width: 404px;
+
+.who-we-are-sec .subtitle {
   color: #ffff;
+  text-transform:uppercase;
+  letter-spacing: 12px;
+  line-height: calc(30/16);
 }
-.who-we-are-sec p{
+
+.who-we-are-sec .title5 {
+  margin: 15px 0 31px;
+  max-width: 496px;
+  color: #ffff;
+  font-size: 60px;
+  line-height: calc(60/60);
+  font-weight: 500;
+}
+
+.who-we-are-sec p {
   max-width: 496px;
   line-height: calc(24/16);
   color: #ffff;
   margin-bottom: 33px;
 }
-.who-we-are-sec .primary-btn{
+
+.who-we-are-sec .primary-btn {
   color: white;
-  border:1px solid white;
+  background: white;
+  border: 1px solid white;
 }
 
 /*================
   LOREM SECTION
   ===============
   */
-  .Lorem-Section{
-    padding: 119px 0 ;
-  }
-  .Lorem-Section .title6{
-    max-width: 678px;
-    margin: 0 auto;
-    text-align: center;
-    font-size: 60px;
-    text-transform: capitalize;
-    white-space: nowrap;
-  }
-  .para{
-    margin-top: 28px;
-    text-align: center;
-    line-height: calc(24/16);
-    max-width: 835px;
-  }
+.Lorem-Section {
+  padding: 119px 0;
+}
 
-  /*===========================
+.Lorem-Section .title6 {
+  max-width: 678px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 60px;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.para {
+  margin-top: 28px;
+  text-align: center;
+  line-height: calc(24/16);
+  max-width: 835px;
+}
+
+.future-img-part {
+  display: flex;
+  justify-content: center;
+}
+
+.future-image {
+  max-width: 1212px;
+  position: relative;
+}
+
+.future-image > img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 25px;
+}
+
+.future-image a {
+  height: 152.73px;
+  width: 152.73px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.future-image>a>img {
+  width: 100%;
+  height: 100%;
+}
+.future-image a:hover{
+  transform: translate(-50%,-50%) scale(1.5);
+  transition: 0.5s;
+}
+.future-image a::after{
+  content:"";
+  background: url("./assets/rotateellipse.png") no-repeat center/cover;
+  position: absolute;
+  height:105.3px;
+  width:105.3px;
+  inset:23px;
+  animation: rotate 3s infinite linear;
+}
+@keyframes rotate {
+  0%{
+    transform: rotate(0deg);
+  }
+  100%{
+    transform: rotate(360deg);
+  }
+  
+}
+
+
+/*===========================
   CEBURU FEATURES SECTION
   ==============================
   */
-  .title7{
-    max-width: 503px;
-    text-transform: capitalize;
-    font-size: 60px;
-    font-weight: 500;
-    margin: 15px 0 26px;
-    line-height: calc(60/60);
-    white-space: nowrap;
-  }
-  .subpara{
-    font-size: 16px;
-    margin-bottom: 28px;
-    max-width: 496px;
-  }
-  .features{
-    margin-top: 10px;
-    border: 1px solid var(--secondary-color);
-  }
-  .features-item{
-    line-height: calc(24/16);
-    display: flex;
-    align-items: center;
-    margin: 17px 0;
-  }
-  .features-item>img{
-    margin-right: 10px;
-  }
-  
-
-
-
-
-
-/* ===== Responsive Styling ===== */
-@media screen and (max-width: 992px) {
-  .title3 {
-    font-size: 48px;
-  }
-
-  .para {
-    font-size: 15px;
-    padding: 0 10px;
-  }
+.title7 {
+  max-width: 503px;
+  text-transform: capitalize;
+  font-size: 60px;
+  font-weight: 500;
+  margin: 15px 0 26px;
+  line-height: calc(60/60);
+  white-space: nowrap;
 }
 
-@media screen and (max-width: 768px) {
-  .main-sec {
-    padding: 80px 0 40px;
-  }
-
-  .title2 {
-    font-size: 14px;
-    letter-spacing: 2px;
-  }
-
-  .title3 {
-    font-size: 36px;
-  }
-
-  .para {
-    font-size: 14px;
-    line-height: 1.6;
-  }
+.subpara {
+  font-size: 16px;
+  margin-bottom: 28px;
+  max-width: 496px;
 }
 
-@media screen and (max-width: 480px) {
-  .main-sec {
-    padding: 60px 0 30px;
-  }
+.features {
+  margin-top: 10px;
+  border: 1px solid var(--secondary-color);
+}
 
-  .title3 {
-    font-size: 28px;
-  }
+.features-item {
+  line-height: calc(24/16);
+  display: flex;
+  align-items: center;
+  margin: 17px 0;
+}
 
-  .para {
-    font-size: 13.5px;
-  }
+.features-item>img {
+  margin-right: 10px;
 }
 
 
+/*=====================
+  client section
+  =======================
+  */
+.client-sec {
+  padding: 55.55px 0px;
+}
 
+.caption{
+  margin: 0 auto;
+  max-width: 195px;
+  text-transform: uppercase;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: calc(30/16);
+  letter-spacing: 2.5px;
+}
 
+.client-cntn {
+  padding: 55.55px 0;
+}
 
+.client-name {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.client-name img:hover{
+  transform: scale(1.1);
+  transition: 0.2s;
+}
+
+/*===============================
+  FOOTER SECTION
+  =================================
+  */
+.footer-section {
+  padding: 50px 0px;
+}
+
+.get-btn {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.get-in-touch-part .title-big {
+  font-size: 32px;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.get-in-touch-part .subpara {
+  font-size: 14px;
+  line-height: calc(24/16);
+  max-width: 550px;
+}
+
+.footer-cntn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-logo {
+  padding: 50px 0;
+  display: flex;
+  justify-content: center;
+}
+.footer-logo:hover{
+  transform: scale(0.5);
+  transition: 0.3s ;
+}
+
+.footer-bottom {
+  border-top: 1px solid #e3e3e3;
+  padding: 15px 0;
+}
+
+.footer-end {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.copy-text {
+  font-size: 14px;
+  color: #333;
+}
+
+.footer-links a {
+  font-size: 14px;
+  color: #000;
+  text-decoration: none;
+}
+
+.footer-links span {
+  font-size: 16px;
+  color:var(--secondary-color);
+}
+.footer-links a:hover{
+  color:var(--primary-color);
+  transition: 0.5s;
+}
+.copy-text:hover{
+  color:var(--primary-color);
+  transition: 1s;
+}
+.footer-list{
+  display:inline-block;
+  margin-bottom: 21px;
+}
+.footer-sequence{
+  display: flex;
+  justify-content: center;
+}
+.footer-links{
+  margin: 0 25px;
+  color: var(--secondary-color);
+}
+.activa{
+  margin-left: 0px;
+}
+.end{
+  margin-right: 0px;
+}
+.footer-links:hover{
+  color:var(--primary-color);
+}
+.social-links{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+.media-links{
+  margin-right: 12px;
+}
 
 
 
@@ -684,30 +854,40 @@ WHO-WE-ARE-SECTION
   .banner-wrpr p {
     font-size: 14px;
   }
+  .caption{
+    display: flex;
+    justify-content: center;
+  }
 }
+
 /*=======================
   support section media queries
   ========================
   */
 @media screen and (max-width:992px) {
-  .col-50{
+  .col-50 {
     width: 100%;
   }
-  .spprt-img{
+
+  .spprt-img {
     margin-bottom: 30px;
   }
-  .who-we-are-sec{
+
+  .who-we-are-sec {
     padding: 120px 0;
   }
 }
+
 @media screen and (max-width:768px) {
-  .title4{
+  .title4 {
     font-size: 22px;
   }
-  .subtitle{
+
+  .subtitle {
     font-size: 22px;
   }
-  .spprt-cntn p{
+
+  .spprt-cntn p {
     font-size: 18px;
   }
 }
@@ -717,34 +897,126 @@ LOREM SECTION MEDIA
 && CEBURU FEATURES MEDIA
 ====================
 */
-@media screen and (max-width: 768px){
-    .Lorem-Section .title6{
-        font-size: 40px;
-        white-space: normal;
-    }
-    .title7{
-      white-space: normal;
-      font-size: 22px;
-    }
-    .subpara{
-      font-size: 12px;
-    }
-}
-@media(max-width: 992px){
-    .Lorem-Section .title6{
-        font-size: 42px;
-    }
-    .para{
-        font-size: 16px;
-    }
+@media screen and (max-width: 768px) {
+  .Lorem-Section .title6 {
+    font-size: 40px;
+    white-space: normal;
+  }
+
+  .title7 {
+    white-space: normal;
+    font-size: 22px;
+  }
+
+  .subpara {
+    font-size: 12px;
+  }
 }
 
-@media(max-width: 576px){
-    .Lorem-Section .title6{
-        font-size: 32px;
-    }
-    .para{
-        font-size: 14px;
-        padding: 0 15px;
-    }
+@media(max-width: 992px) {
+  .Lorem-Section .title6 {
+    font-size: 42px;
+  }
+
+  .para {
+    font-size: 16px;
+  }
+}
+
+@media(max-width: 576px) {
+  .Lorem-Section .title6 {
+    font-size: 32px;
+  }
+
+  .para {
+    font-size: 14px;
+    padding: 0 15px;
+  }
+}
+
+/*==========================
+CLIENT SECTION MEDIA QUERIES
+============================
+*/
+@media screen and (max-width:992px) {
+  .col-2 {
+    width: 33.33%;
+  }
+
+  .client-name {
+    margin-bottom: 25px;
+  }
+  .last-item{
+    margin:0px;
+  }
+
+}
+
+@media screen and (max-width:768px) {
+  .col-2 {
+    width: 50%;
+  }
+  
+
+}
+
+@media screen and (max-width:576px) {
+  .col-2 {
+    width: 100%;
+  }
+
+  .subtitle {
+    max-width: 100px;
+    font-size: 10px;
+  }
+
+}
+
+/*===========================
+FOOTER SECTION MEDIA QUERIES
+==============================
+*/
+@media screen and (max-width:992px) {
+  .get-btn {
+    justify-content: center;
+  }
+
+  .footer-cntn {
+    text-align: center;
+  }
+  .footer-logo > a{
+    display: flex;
+    justify-content: center;
+  }
+
+  .get-in-touch-part .title-big {
+    font-size: 26px;
+  }
+
+  .get-in-touch-part .subpara {
+    font-size: 13px;
+    max-width: 100%;
+  }
+
+}
+@media screen and (max-width:768px) {
+  .footer-sequence{
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-links{
+    margin: 0px;
+  }
+  .footer-list{
+    margin: 0;
+  }
+  .title5{
+    font-size: smaller;
+  }
+  .future-image a , .future-image>a::after{
+    height: 50px;
+    width: 50px;
+    transform: translate(-50%,-50%);
+  }
+  
 }
